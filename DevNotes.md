@@ -1,5 +1,11 @@
 Here we record notes about the application structure and what lead to those decisions. The goal is to ease onboarding of new developers.
 
+## Documentation
+
+Please take care to document your code. If you are making broader decisions about the structure of the app add those as a section in this document.
+
+**Comment generously in your source code!** – remember this project is for learning and will be the first *real* project many graduates work on. Leave your reasoning and knowledge behind. Do not assume the next person to read your code knows what is going on.
+
 ## Authentication
 
 We have an obligation to limit our users to Le Wagon alumni to protect the intellectual property of Le Wagon. In order to do so we will limit the login options to only *Login with Github* in order to then check the user's membership of the Le Wagon organisation.
