@@ -12,6 +12,21 @@ We have an obligation to limit our users to Le Wagon alumni to protect the intel
 
 In future version of this application – when we want to display the challenge content or progress in our app – it will also be essential to have access to the user's Github repositories.
 
+## *Profile* instead of *User*
+
+A design pattern that we use in the app is to isolate the *User* model as much as possible. The goal is for the *User* to only include data which is personally identifiable information, or to do with authentication. All other models should link to *Profile* instead.
+
+With this design pattern we gain:
+- The ability to delete the user (at their request, or as moderation action) without affecting the content in the rest of the app. No *BuddyUp*, for example, will be orphaned or need to be deleted because the user who created it is removed.
+- Future flexibility in adding features around additional email addresses per user that need verification.
+- Future options for support methods that involved a shadow user account for support agents to experience the app as the user.
+
+Here it is illustrated:
+
+<img width="962" alt="profile centric" src="https://github.com/KIKMAKER/pgp-le-buddy/assets/6637209/8dcb16b8-672d-4b04-9bf0-73c1b5f60c20">
+
+Any Pull Requests that deviate from this pattern, unless impossible, will not be accepted.
+
 ## Seeds file
 
 To prevent *development* seed data from making it into *production* while still offering the opportunity to seed in *production* the seeds file was modified to enable the split per environment.
