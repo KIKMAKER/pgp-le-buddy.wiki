@@ -3,6 +3,7 @@
 Here we document the how and why of the app, the reasons behind actions.
 
 If you're new to the project, please start by reviewing [the Culture page](wiki/Culture).
+The live app will be found at lebuddy.postgradprojects.com
 
 ## Links to resources
 
